@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">ActivityChangingHelloWorld</string>
+    <string name="hello_kotlin">hola Kotlin</string>
+    <string name="hola">hola</string>
+    <string name="mon">mon!</string>
+    <string name="third_title">Tercera activity</string>
+    <string name="go_second">Anar a la segona</string>
+    <string name="go_third">Anar a la tercera</string>
+    <string name="logcat_button">Boto Logcat</string>
+    <string name="toast_button">Boto Toast</string>
+    <string name="logcat_message">boto apretat Logcat</string>
+    <string name="toast_message">Boto apretat Toast</string>
+</resources>
